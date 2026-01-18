@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+}
+.banner {
+    background-color: #123c77;
+    color: #fff;
+    padding: 50px 400px;
+    margin: 76px;
+}
+.block-conten {
+}
+.tag {
+    height: 40px;
+    background-color: transparent;
+    padding: 0 12px;
+    border: 1px solid #5d6d84;
+    display: inline-block;
+    line-height: 40px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+}
+.slogan {
+    font-size: 30px;
+    margin-bottom: 24px;
+}
+.des {
+    width: 665px;
+    line-height: 28px;
+    margin-top: 24px;
+}
+.button-navigates {
+}
+.button-primany {
+    height: 50px;
+    padding: 0 20px;
+    background-color:#1a73e8;
+    color: #fff;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.reviews {
+}
+.card {
+    padding: 24px 16px;
+    border: 1px solid #3f5473;
+    border-radius: 20px;
+    width: 200px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.5s linear;
+    background-color: #223d63;
+}
+.card:hover{
+    transform: translateY(-10px);
+}
+.number {
+}
+.title {
+}
+.main {
+}
+.footer {
+}
+.main {
+    margin-top: 76px;
+    width: 1500px;
+    margin: 0 auto;
+}
+.service-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 12px;
+
+}
+.service-descriiption {
+}
+.main {
+}
+.service-title {
+    
+}
+.service-descriiption {
+}
+.service-item {
+}
+.tag-hot {
+}
+.service-name {
+}

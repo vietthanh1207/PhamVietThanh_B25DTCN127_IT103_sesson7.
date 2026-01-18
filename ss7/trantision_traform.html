@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .button {
+        height: 40px;
+        padding: 0 10px;
+        background-color: blue;
+        transition: all 2s linear;
+      }
+
+      .button:hover {
+        background-color: rgb(25, 16, 105);
+        color: white;
+      }
+
+      .tranform {
+        height: 100px;
+        width: 100px;
+        background-color: rgb(8, 109, 92);
+        transition: all 2s linear;
+      }
+
+      .tranform:hover {
+        transform: scale(1.5);
+        transform: rotate(300deg);
+        transform: scale(20deg);
+        transform: translate(10px, -10px);
+      }
+    </style>
+  </head>
+  <body>
+    <button class="button">Button</button>
+
+    <div class="tranform">Tranform</div>
+  </body>
+</html>

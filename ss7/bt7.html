@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .card {
+        padding: 20px;
+        margin: 20px;
+        border: 1px solid black;
+        height: 650px;
+        width: 400px;
+      }
+      h1 {
+        padding-top: 30px;
+        color: #1a7c75;
+        text-align: center;
+        /* margin-bottom: 40px; */
+        padding-bottom: 40px;
+      }
+      h3 {
+        color: #1a7c75;
+      }
+      .input {
+        border: 1px solid #a1aec0;
+        width: 100%;
+        height: 40px;
+        border-radius: 8px;
+      }
+      .service {
+        border: 1px solid #a1aec0;
+        width: 100%;
+        height: 40px;
+        border-radius: 8px;
+      }
+      .feedback {
+        border: 1px solid #a1aec0;
+        width: 100%;
+        height: 100px;
+        border-radius: 8px;
+        text-align: top;
+        resize: none;
+      }
+      .button {
+        background-color: #0ea5a4;
+        text-align: center;
+        width: 350px;
+        height: 45px;
+        border-radius: 8px;
+        color: white;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div>
+        <h1>Biểu Mẫu Feedback Phòng Khám Nha Khoa</h1>
+      </div>
+      <div>
+        <h3>Họ và Tên</h3>
+        <input type="fullName" placeholder="Nhập họ tên" class="input" />
+      </div>
+      <div>
+        <h3>Email</h3>
+        <input type="email" placeholder="example@gmail.com" class="input" />
+      </div>
+      <div>
+        <h3>Dịch vụ đã sử dụng</h3>
+        <select name="service" id="service" class="service">
+          <option value="1">Khám răng tổng quát</option>
+          <option value="2">Niềng răng</option>
+        </select>
+      </div>
+      <div>
+        <h3>Mức độ hài lòng</h3>
+        <select name="service" id="service" class="service">
+          <option value="1">Rất hài lòng</option>
+          <option value="2">Không hài lòng</option>
+        </select>
+      </div>
+      <div>
+        <h3>Nội dung phản hồi</h3>
+        <textarea
+          name="feedback"
+          id="feedback"
+          placeholder="Hãy cho chúng tôi biết cảm nhận của bạn..."
+          class="feedback"
+        ></textarea>
+      </div>
+      <br />
+      <button class="button">Gửi feedback</button>
+    </div>
+  </body>
+</html>
